@@ -1,0 +1,26 @@
+<script>
+(() => {
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function initLectureImages() {
+    const images = document.querySelectorAll('img[src*="/post/youtube2026/featured"]');
+    images.forEach(img => {
+      const still = img.getAttribute('src');
+      const full = img.classList.contains('featured-image');
+      const animation = full ? '/media/youtube2026/lectures.gif' : '/media/youtube2026/thumb.gif';
+      img.alt = 'Sex opnir fyrirlestrar á YouTube-rás Stjarnvísindafélags Íslands';
+      function update() {
+        img.src = motion.matches ? still : animation;
+        img.style.height = 'auto';
+      }
+      img.addEventListener('error', () => { img.src = still; }, {once:true});
+      motion.addEventListener('change', update);
+      update();
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLectureImages, {once:true});
+  } else {
+    initLectureImages();
+  }
+})();
+</script>
