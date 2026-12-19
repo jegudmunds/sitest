@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=KyLjv_MqUGk'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### From Curiosity to the Cosmos; A Tale of Humanity’s Progress
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=KyLjv_MqUGk)
 
 _Sjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla íslands kynna:_
 From Curiosity to the Cosmos; A Tale of Humanity’s Progress

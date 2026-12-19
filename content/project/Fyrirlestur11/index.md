@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=LIydLxYbids'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### Almyrkvinn 12. ágúst 2026 – Hvernig tókst til?
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=LIydLxYbids)
 
 _Stjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla Íslands kynna:_  
 Almyrkvinn 12. ágúst 2026 – Hvernig tókst til?

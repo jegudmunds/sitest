@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=K9TBQtWAIU8'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### Ljósmælingar myrkvatvístirna: Reynslan af stjörnustöðinni í Nesjum
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=K9TBQtWAIU8)
 
 _Stjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla Íslands kynna:_  
 Ljósmælingar myrkvatvístirna: Reynslan af stjörnustöðinni í Nesjum

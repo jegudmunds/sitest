@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=iUGxoTh66H0'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### Sólmyrkvi staðfestir afstæðiskenninguna
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=iUGxoTh66H0)
 
 _Sjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla íslands kynna:_
 Sólmyrkvi staðfestir afstæðiskenninguna. Matthias Baldurson Harksen, doktorsnemand við Háskóla Íslands, heldur fyrirlestur fyrir almenning.

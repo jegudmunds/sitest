@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=22xX13iZ8ws'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### Stelpur í stjörnufræði
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=22xX13iZ8ws)
 
 _Stjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla Íslands kynna:_  
 Stelpur í stjörnufræði

@@ -12,7 +12,7 @@ image:
 url_code: ''
 url_pdf: ''
 url_slides: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=U8U7ObeC8No'
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -23,6 +23,8 @@ slides: ""
 ---
 
 ### Kosmísk dögun afhjúpuð: leitin að fyrstu stjörnunum og vetrarbrautunum með James Webb geimsjónaukanum
+
+[Horfa á upptöku fyrirlestrarins á YouTube](https://www.youtube.com/watch?v=U8U7ObeC8No)
 
 _Sjörnuskoðunarfélag Seltjarnarness og Stjarnvísindafélag Íslands ásamt Háskóla íslands kynna:_
 Kosmísk dögun afhjúpuð: leitin að fyrstu stjörnunum og vetrarbrautunum með James Webb geimsjónaukanum. Kasper Elm Heintz, lektor við Kaupmannahafnarháskóla, heldur fyrirlestur fyrir almenning.
